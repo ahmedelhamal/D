@@ -1,8 +1,8 @@
 {
-  "build": 161,
-  "versionName": "1.161",
+  "build": 162,
+  "versionName": "1.162",
   "url": "https://ahmedelhamal.github.io/D/AK.apk",
-  "sha256": "485f1f9c164d21de0fd167ea4ec86786b03003c22ac02043af1646a6a676b2a9",
+  "sha256": "6b981c007a61cc58dc219daa36db283266999fde2106cd29833457e97183231b",
   "size": 12996733,
-  "notes": "AK build 161"
+  "notes": "AK build 162"
 }
